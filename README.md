@@ -9,6 +9,7 @@ Alankar Chains studies when evidence justifies **changing a model's structure** 
 
 | Page | What you'll find |
 |---|---|
+| [About the project](About.md) | Research purpose, mathematical approach, evidence, limits, and how to review it. |
 | [Quickstart](Quickstart.md) | Verify the download, run the tests and demo, reproduce the synthetic benchmarks. |
 | [Architecture](Architecture.md) | How SDF, Bayesian evidence and the controller work together. |
 | [Experiments](Experiments.md) | Verified results, matched comparisons, negative findings, and limits. |
