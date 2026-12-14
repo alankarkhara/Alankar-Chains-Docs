@@ -2,6 +2,8 @@
 
 Alankar Chains studies when evidence justifies **changing a model's structure** rather than continuing to tune its parameters. This public companion explains the research software, how to reproduce its checks, and what remains unproven.
 
+**[Public website](https://alankarkhara.github.io/Alankar-Chains-Docs/)** · [Video library](https://alankarkhara.github.io/Alankar-Chains-Docs/watch/) · [Experiment and test register](https://alankarkhara.github.io/Alankar-Chains-Docs/experiment-register/)
+
 **Research release:** v0.1.0-rc.3  
 **Principal investigator:** Alankar Sukhdev Singh Khara, Natural Philosophy Research Centre, British Columbia, Canada.
 
