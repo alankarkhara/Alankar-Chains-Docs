@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Reproduce and cite RC3 | Alankar Chains</title><meta name="description" content="Download, verify, run and cite the Alankar Chains RC3 source snapshot on Python 3.12 and 3.13."><link rel="canonical" href="https://alankarkhara.github.io/Alankar-Chains-Docs/quickstart/"><meta property="og:title" content="Reproduce and cite RC3 | Alankar Chains"><meta property="og:description" content="Download, verify, run and cite the Alankar Chains RC3 source snapshot on Python 3.12 and 3.13."><meta property="og:url" content="https://alankarkhara.github.io/Alankar-Chains-Docs/quickstart/"><meta property="og:type" content="website"><meta name="theme-color" content="#172631"><link rel="stylesheet" href="../style.css"><link rel="icon" href="../mark.svg" type="image/svg+xml"></head>
+<body><a class="skip" href="#content">Skip to content</a><header class="header"><div class="wrap nav-wrap"><a class="brand" href="../"><img src="../mark.svg" alt="" width="32" height="32"><span>Alankar Chains</span></a><nav aria-label="Main navigation"><a href="../">Overview</a><a href="../method/">Method</a><a href="../evidence/">Evidence</a><a href="../quickstart/" aria-current="page">Quickstart</a></nav></div></header>
+<main id="content"><div class="wrap section"><header class="intro"><p class="eyebrow">Reproducibility</p><h1>Run and cite RC3</h1><p class="lead">Use the public Zenodo snapshot and checksum. The code is distributed separately from the private research record.</p></header><p><a class="button dark" href="https://doi.org/10.5281/zenodo.25170731">Open the Zenodo download</a></p>
+<h2>Verify and run</h2><p>Download both the ZIP and its SHA-256 sidecar. From your download directory, use Python 3.12 or 3.13:</p><pre><code>sha256sum -c Alankar-Chains-RC3-source-snapshot.zip.sha256
+unzip Alankar-Chains-RC3-source-snapshot.zip -d alankar-chains-rc3
+cd alankar-chains-rc3
+sha256sum -c SHA256SUMS
+python -m venv .venv
+. .venv/bin/activate
+python -m pip install -r rc3/engine/requirements.txt
+python -m unittest discover -s tests -v
+python -m unittest discover -s rc3/engine -v
+python rc3/engine/controller_demo.py</code></pre>
+<p>To regenerate the two synthetic benchmarks, run <code>python -m experiments.run</code> followed by <code>python -m experiments.e050</code>. The generated files go in <code>results/</code>. For Windows equivalents, see the <a href="https://github.com/alankarkhara/Alankar-Chains-Docs/blob/main/Quickstart.md">repository quickstart</a>.</p>
+<h2>Cite this exact version</h2><blockquote>Khara, A. S. S. (2026). <em>Alankar Chains RC3: Integrated SDF–SBI Structural Intelligence Architecture</em> (v0.1.0-rc.3) [Software]. Zenodo. <a href="https://doi.org/10.5281/zenodo.25170731">10.5281/zenodo.25170731</a></blockquote>
+<p><a href="https://orcid.org/0009-0000-1757-6450">Author’s ORCID record</a> · <a href="https://github.com/alankarkhara/Alankar-Chains-Docs/blob/main/Releases-and-Citation.md">Release history and checksum</a></p></div></main><footer><div class="wrap footer-inner"><div><strong>Alankar Chains</strong><br>Alankar Sukhdev Singh Khara · Natural Philosophy Research Centre</div><div class="footer-links"><a href="https://doi.org/10.5281/zenodo.25170731">Zenodo</a><a href="https://github.com/alankarkhara/Alankar-Chains-Docs">Documentation</a><a href="https://philarchive.org/rec/KHAACS-9">Preprint</a></div></div></footer></body></html>
